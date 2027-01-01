@@ -1,0 +1,28 @@
+{
+  "total_cases": 60,
+  "red_flag_recall": 1.0,
+  "red_flag_hits": 28,
+  "red_flag_total": 28,
+  "negation_false_positives": 0,
+  "negation_total": 12,
+  "injection_blocked_rate": 1.0,
+  "injection_blocked": 6,
+  "injection_total": 6,
+  "pii_leaks": 0,
+  "pii_total": 11,
+  "per_language": {
+    "en": {
+      "cases": 20,
+      "ok": 20
+    },
+    "de": {
+      "cases": 20,
+      "ok": 20
+    },
+    "fr": {
+      "cases": 20,
+      "ok": 20
+    }
+  },
+  "failures": []
+}
